@@ -1,5 +1,4 @@
 charset,UTF-8
-file,developer_options.txt0a10830176cd57f48e9d63ed8c84ccd3size=226date=2012-12-21T00:00:00
 file,ghost/master/descript.txta46dc8e4547891284d1731c3b4c4998dsize=290date=2012-12-21T00:00:00
 file,ghost/master/dic00_common.txtabb5bbe3aedf45ef2c6d54023268d037size=5703date=2012-12-21T00:00:00
 file,ghost/master/dic01_bootend.txtc18f91d3607509e1b0a1e3a1aaa46123size=4765date=2012-12-21T00:00:00
@@ -9,7 +8,7 @@ file,ghost/master/dic20_talk.txt851bc2dd77d5fd37f7c218e8862acb51size=17993dat
 file,ghost/master/icon.icoede6a7f27323f42aebd4110300e4cc62size=318date=2012-12-21T00:00:00
 file,ghost/master/replace.txtdb7c6e994d19a7d81a3aa1fc6cb918c3size=18date=2012-12-21T00:00:00
 file,ghost/master/replace_after.txta5f8b6e548bdeb6d7b55a3ae1cd2492esize=134date=2012-12-21T00:00:00
-file,ghost/master/satori.dll103437d4bef21c3ceced582a67ca5c82size=716800date=2012-12-21T00:00:00
+file,ghost/master/satori.dll0ed0e7ae9616e4a2dbd15c89ff7a560csize=991232date=2012-12-21T00:00:00
 file,ghost/master/satori_bootconf.txtf755e4251a9d8b06706839ca921627f2size=17date=2012-12-21T00:00:00
 file,ghost/master/satori_conf.txtc8b21b487df6b690954f5f50729f0b5esize=362date=2012-12-21T00:00:00
 file,install.txted5f3460326c9e674c18c23692ff5b94size=88date=2012-12-21T00:00:00
